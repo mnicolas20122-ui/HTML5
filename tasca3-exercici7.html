@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ca">
+   <head>
+       <meta charset="UTF-8">
+       <title>Taula B. Resultat</title>
+   </head>
+   <body>
+       <h4 id="resultat" align="center">Taula B. Resultat</h4>
+       <table border="1" width="100%" cellspacing="0" cellpadding="8">
+           <tr>
+               <td rowspan="2" width="25%" bgcolor="blue" valign="top">
+                   <p align="center"><strong>Formular?</strong></p>
+                   <form name="f1" onsubmit="return comprovar();">
+                       <label>Nom: <input type="text" name="nom" value="Manu" size="12"></label><br>
+                       <label>Id: <input type="text" name="id" value="--" size="12"></label><br>
+                       <label>Professió:<br><textarea name="professio" rows="3" cols="14"></textarea></label><br>
+                       <label>Estat: <input type="text" name="estat" size="10"></label><br>
+                       <span>Preferències:</span>
+                       <input type="checkbox" checked> Xarxes
+                       <input type="checkbox"> Sistemes<br>
+                       <span>Nivell curs:</span>
+                       <input type="radio" name="nivell"> 1r
+                       <input type="radio" name="nivell" checked> 2n<br>
+                       <label>Edat:
+                           <select name="edat">
+                               <option selected>Entre 16 i 20</option>
+                               <option>Més de 20</option>
+                           </select>
+                       </label><br><br>
+                       <input type="submit" value="Enviar">
+                       <input type="reset" value="Borrar">
+                   </form>
+               </td>
+               <td colspan="2" width="75%" bgcolor="red" valign="top">
+                   <p align="center"><strong>Aquí provar tots els estils de lletres</strong></p>
+                   <p>
+                       <strong>Negreta</strong> <em>Italica</em> <mark>marcada</mark>
+                       <span>Destacada</span> &laquo;Entre comes&raquo;
+                       <small>Lletra petita</small> <strong>Remarcada</strong>
+                       log<sub>2</sub> 1; m<sup>2</sup>
+                   </p>
+               </td>
+           </tr>
+           <tr>
+               <td colspan="2" bgcolor="gray" valign="top">
+                   <p align="right"><strong>Aquí provar tots els tipus d'enllaços</strong></p>
+                   <p align="center">
+                       <a href="tasca3-exercici6.html">Tornar al menu</a> |
+                       <a href="tasca3-exercici6.html#estructura">Tornar a la Taula A. Estructura</a> |
+                       <a href="https://www.google.com" target="_blank">Google</a> |
+                       <a href="https://calendar.google.com" target="_blank">Calendari</a>
+                   </p>
+               </td>
+           </tr>
+           <tr>
+               <td rowspan="2" bgcolor="yellow" valign="top">
+                   <p align="center"><strong>Inserirem un altre taula</strong></p>
+                   <table border="1" align="center" cellpadding="6">
+                       <tr>
+                           <th colspan="4">Taula<br>Prova</th>
+                       </tr>
+                       <tr>
+                           <td>A</td>
+                           <td>B</td>
+                           <td>C</td>
+                           <td>D</td>
+                       </tr>
+                       <tr>
+                           <td>E</td>
+                           <td colspan="2" rowspan="2" align="center" valign="middle">G</td>
+                           <td>F</td>
+                       </tr>
+                       <tr>
+                           <td rowspan="2">H</td>
+                           <td>I</td>
+                       </tr>
+                   </table>
+               </td>
+               <td width="35%" bgcolor="deeppink" valign="top">
+                   <p><strong>Exemple de llistes ordenades</strong></p>
+                   <ol>
+                       <li>Aplicacions Web</li>
+                       <li>Sistemes operatius en xarxa</li>
+                       <li>Seguretat</li>
+                       <li>Bases de dades</li>
+                   </ol>
+               </td>
+               <td width="40%" bgcolor="lime" valign="top">
+                   <p align="right"><strong>Exemple de llistes desordenades</strong></p>
+                   <ul>
+                       <li>Aplicacions Web</li>
+                       <li>Sistemes operatius en xarxa</li>
+                       <li>Seguretat</li>
+                       <li>Bases de dades</li>
+                   </ul>
+               </td>
+           </tr>
+           <tr>
+               <td colspan="2" bgcolor="blueviolet" valign="middle">
+                   <p align="center"><strong>Imatge</strong></p>
+                   <p align="center">
+                       <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1920px-CSS3_logo_and_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="90" height="90" alt="CSS3">
+                   </p>
+               </td>
+           </tr>
+           <tr>
+               <td colspan="3" bgcolor="lightgray">
+                   <p align="center"><strong>Aquí hi anirà el codi font</strong></p>
+                   <p align="center">
+                       <code>function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }</code>
+                   </p>
+               </td>
+           </tr>
+       </table>
+   </body>
+</html>
